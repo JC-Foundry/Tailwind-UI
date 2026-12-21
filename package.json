@@ -26,7 +26,7 @@
     "example:html": "tailwindcss -i ./examples/static-html/site.css -o ./examples/static-html/output.css --watch"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.0.0",
+    "@tailwindcss/cli": "^4.3.5",
     "tailwindcss": "^4.0.0"
   }
 }
